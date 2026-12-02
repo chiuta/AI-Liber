@@ -116,7 +116,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. The app is offere
 
 ## Summary
 
-AI Liber is a single-file HTML chat front-end for free no-account AI services, bring-your-own-key APIs, local Ollama/LM Studio servers and an in-browser WebLLM model, plus a directory of free AI tools, a quiz and prompt ideas. 8 UI languages. Keys are kept in localStorage (AES-GCM obfuscated, not strong encryption). Chat requires internet access to the chosen provider. MIT licence.
+AI Liber is a single-file HTML chat front-end for free no-account AI services, bring-your-own-key APIs, local Ollama/LM Studio servers and an in-browser WebLLM model, plus a directory of free AI tools, a quiz and prompt ideas. 8 UI languages. Keys are kept in localStorage (AES-GCM obfuscated, not strong encryption). Chat requires internet access to the chosen provider. Apache-2.0 licence.
 
 ## Sources verified on 02.11.2026
 - Anthropic (https://platform.claude.com/docs/en/about-claude/models/overview and .../model-deprecations): `claude-sonnet-4-20250514` retired (15 June 2026) -> `claude-sonnet-5-5`; `claude-opus-4-6` -> `claude-opus-5-5`; `claude-haiku-4-5-20251001` kept (still active).

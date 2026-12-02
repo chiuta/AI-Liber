@@ -88,7 +88,7 @@ Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf. Az alkalmazás 
 
 ## Összefoglaló
 
-Az AI Liber egy egyfájlos HTML csevegőfelület ingyenes, fiók nélküli MI-szolgáltatásokhoz, saját kulcsos API-khoz, helyi Ollama/LM Studio szerverekhez és böngészőbeli WebLLM modellhez, valamint ingyenes MI-eszközök jegyzékével, kvízzel és prompt-ötletekkel. 8 nyelvű felület. A kulcsok a localStorage-ban vannak (AES-GCM-mel elfedve, nem erős titkosítás). A csevegéshez internet-hozzáférés kell a választott szolgáltatóhoz. MIT licenc.
+Az AI Liber egy egyfájlos HTML csevegőfelület ingyenes, fiók nélküli MI-szolgáltatásokhoz, saját kulcsos API-khoz, helyi Ollama/LM Studio szerverekhez és böngészőbeli WebLLM modellhez, valamint ingyenes MI-eszközök jegyzékével, kvízzel és prompt-ötletekkel. 8 nyelvű felület. A kulcsok a localStorage-ban vannak (AES-GCM-mel elfedve, nem erős titkosítás). A csevegéshez internet-hozzáférés kell a választott szolgáltatóhoz. Apache-2.0 licenc.
 
 ## 2026. 11. 2-án ellenőrzött források
 - Anthropic (https://platform.claude.com/docs/en/about-claude/models/overview és .../model-deprecations): a `claude-sonnet-4-20250514` kivezetve (2026. június 15.) -> `claude-sonnet-5-5`; `claude-opus-4-6` -> `claude-opus-5-5`; a `claude-haiku-4-5-20251001` marad (még aktív).

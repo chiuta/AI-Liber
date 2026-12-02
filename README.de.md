@@ -88,7 +88,7 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf. Die Anwendung wir
 
 ## Zusammenfassung
 
-AI Liber ist ein HTML-Chat-Frontend in einer einzigen Datei für kostenlose KI-Dienste ohne Konto, APIs mit eigenem Schlüssel, lokale Ollama-/LM-Studio-Server und ein WebLLM-Modell im Browser, dazu ein Verzeichnis kostenloser KI-Werkzeuge, ein Quiz und Prompt-Ideen. Oberfläche in 8 Sprachen. Schlüssel werden im localStorage gehalten (mit AES-GCM verschleiert, keine starke Verschlüsselung). Der Chat erfordert Internetzugang zum gewählten Anbieter. MIT-Lizenz.
+AI Liber ist ein HTML-Chat-Frontend in einer einzigen Datei für kostenlose KI-Dienste ohne Konto, APIs mit eigenem Schlüssel, lokale Ollama-/LM-Studio-Server und ein WebLLM-Modell im Browser, dazu ein Verzeichnis kostenloser KI-Werkzeuge, ein Quiz und Prompt-Ideen. Oberfläche in 8 Sprachen. Schlüssel werden im localStorage gehalten (mit AES-GCM verschleiert, keine starke Verschlüsselung). Der Chat erfordert Internetzugang zum gewählten Anbieter. Apache-2.0-Lizenz.
 
 ## Am 2.11.2026 geprüfte Quellen
 - Anthropic (https://platform.claude.com/docs/en/about-claude/models/overview und .../model-deprecations): `claude-sonnet-4-20250514` eingestellt (15. Juni 2026) -> `claude-sonnet-5-5`; `claude-opus-4-6` -> `claude-opus-5-5`; `claude-haiku-4-5-20251001` beibehalten (noch aktiv).
