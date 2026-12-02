@@ -104,7 +104,7 @@ Descarcă `index.html` și deschide-l în browser. Interfața, catalogul, quiz-u
 
 ## Licență
 
-MIT — vezi fișierul LICENSE
+Apache-2.0 — vezi fișierul LICENSE
 
 ## Audit
 
@@ -116,7 +116,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. Aplicația este o
 
 ## Rezumat
 
-AI Liber este o interfață de chat într-un singur fișier HTML pentru servicii AI gratuite fără cont, API-uri cu cheia proprie, servere locale Ollama/LM Studio și un model WebLLM în browser, plus un director de instrumente AI gratuite, un test și idei de prompturi. 8 limbi de interfață. Cheile se păstrează în localStorage (ofuscate AES-GCM, nu criptare puternică). Chatul necesită acces la internet către furnizorul ales. Licență MIT.
+AI Liber este o interfață de chat într-un singur fișier HTML pentru servicii AI gratuite fără cont, API-uri cu cheia proprie, servere locale Ollama/LM Studio și un model WebLLM în browser, plus un director de instrumente AI gratuite, un test și idei de prompturi. 8 limbi de interfață. Cheile se păstrează în localStorage (ofuscate AES-GCM, nu criptare puternică). Chatul necesită acces la internet către furnizorul ales. Licență Apache-2.0.
 
 ## Surse verificate la 2.11.2026
 - Anthropic (https://platform.claude.com/docs/en/about-claude/models/overview și .../model-deprecations): `claude-sonnet-4-20250514` retras (15 iunie 2026) -> `claude-sonnet-5-5`; `claude-opus-4-6` -> `claude-opus-5-5`; `claude-haiku-4-5-20251001` păstrat (încă activ).

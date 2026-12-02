@@ -104,7 +104,7 @@ Download `index.html` and open it in a browser. The interface, the catalogue, th
 
 ## Licence
 
-MIT — see the LICENSE file
+Apache-2.0 — see the LICENSE file
 
 ## Audit
 

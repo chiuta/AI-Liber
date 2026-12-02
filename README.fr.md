@@ -76,7 +76,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. L'interface, le cata
 
 ## Licence
 
-MIT — voir le fichier LICENSE
+Apache-2.0 — voir le fichier LICENSE
 
 ## Audit
 
@@ -88,7 +88,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf. L'application es
 
 ## Résumé
 
-AI Liber est une interface de chat HTML en un seul fichier pour des services d'IA gratuits sans compte, des API avec votre propre clé, des serveurs locaux Ollama/LM Studio et un modèle WebLLM dans le navigateur, avec en plus un répertoire d'outils d'IA gratuits, un quiz et des idées de prompts. Interface en 8 langues. Les clés sont conservées dans localStorage (obscurcies par AES-GCM, pas un chiffrement robuste). Le chat nécessite un accès à internet vers le fournisseur choisi. Licence MIT.
+AI Liber est une interface de chat HTML en un seul fichier pour des services d'IA gratuits sans compte, des API avec votre propre clé, des serveurs locaux Ollama/LM Studio et un modèle WebLLM dans le navigateur, avec en plus un répertoire d'outils d'IA gratuits, un quiz et des idées de prompts. Interface en 8 langues. Les clés sont conservées dans localStorage (obscurcies par AES-GCM, pas un chiffrement robuste). Le chat nécessite un accès à internet vers le fournisseur choisi. Licence Apache-2.0.
 
 ## Sources vérifiées le 2.11.2026
 - Anthropic (https://platform.claude.com/docs/en/about-claude/models/overview et .../model-deprecations) : `claude-sonnet-4-20250514` retiré (15 juin 2026) -> `claude-sonnet-5-5` ; `claude-opus-4-6` -> `claude-opus-5-5` ; `claude-haiku-4-5-20251001` conservé (encore actif).
