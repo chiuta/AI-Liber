@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## Nepublicat
+
+- Încărcarea fișierelor în chat: fișierele de peste 25 MB sunt refuzate (mesajul existent „Eroare la citirea fișierului”), iar textul inserat este tăiat la 200 000 de caractere, cu marcajul „[…]”, ca să nu blocheze fila. Test nou `tests/file-limits.test.mjs`.
+
 ## 2.4.6 — 2026-12-13
 
 - SEO: canonical către domeniul propriu, Open Graph/Twitter, JSON-LD WebApplication, robots.txt, sitemap.xml; PromptVault/TranslateHub/VoiceAtelier: hreflang și JSON-LD aliniate la domeniul real.
