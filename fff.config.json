@@ -1,5 +1,19 @@
 {
-  "exceptions": [
-    {"rule": "i18n-parity", "reason": "Fals pozitiv: dicționarul T primește cele 61 de chei de audit (grp*, err*, tt*) la rulare, prin Object.assign (bloc „Chei i18n lipsă”), în toate cele 8 limbi; TAG_T are ca cheie textul sursă în română (nu are intrare ro); QUICK_PROMPTS are numele categoriilor localizate pe limbă. Paritatea a fost verificată la rulare."}
-  ]
+ "exceptions": [
+  {
+   "rule": "i18n-parity",
+   "reason": "Fals pozitiv: dicționarul T primește cele 61 de chei de audit (grp*, err*, tt*) la rulare, prin Object.assign (bloc „Chei i18n lipsă”), în toate cele 8 limbi; TAG_T are ca cheie textul sursă în română (nu are intrare ro); QUICK_PROMPTS are numele categoriilor localizate pe limbă. Paritatea a fost verificată la rulare."
+  }
+ ],
+ "quality": {
+  "scores": {
+   "perf": 15,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 92
+  },
+  "date": "2026-12-18",
+  "tool": "Lighthouse 12.8.2",
+  "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+ }
 }
