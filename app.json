@@ -124,13 +124,13 @@
     "ai-liber.pollauto",
     "ai-liber.sbw"
   ],
-  "sizeBytes": 1747521,
-  "sha256": "d55dff94d198a2a4730a1493f5f6efa01326dc8de2d678a63a47f96569bea344",
+  "sizeBytes": 1749959,
+  "sha256": "853fb2a75cc57a9c44c15972b64400dabd9ec45d4b57062bcb2d53fdd3a726b2",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'self'",
-      "script-src": "'self' 'wasm-unsafe-eval' sha256×13",
+      "script-src": "'self' 'wasm-unsafe-eval' sha256×14",
       "style-src": "'self' 'unsafe-inline'",
       "font-src": "'self' data:",
       "img-src": "'self' data: blob:",
