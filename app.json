@@ -124,8 +124,8 @@
     "ai-liber.pollauto",
     "ai-liber.sbw"
   ],
-  "sizeBytes": 1750009,
-  "sha256": "c104aa3efc7b710d58456ab2b0f0b56589fc567af5f0db6b4d2789baaaff7c26",
+  "sizeBytes": 1755010,
+  "sha256": "18c47e0e97468c47e3ac7292d5f62b50c74b04c3e0f561f392815ae652b918a9",
   "csp": {
     "present": true,
     "directives": {
