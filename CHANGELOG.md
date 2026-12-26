@@ -3,6 +3,7 @@
 ## 2.5.1 — 2026-12-26
 
 - Nucleul AI comun (fff-ai) este acum scris direct în ES2017 și înlocuiește varianta coborâtă automat care era în pagină. Răspunsul curge la fel, bucată cu bucată, iar anularea și erorile se tratează identic.
+- Hash de integritate corectat pe eticheta `<html>`.
 
 ## 2.5.0 — 2026-12-26
 
