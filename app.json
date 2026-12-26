@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "ai-liber",
   "name": "AI Liber — Inteligența artificială pentru toți",
-  "version": "2.4.6",
-  "updated": "2026-12-13",
+  "version": "2.5.0",
+  "updated": "2026-12-26",
   "description": "Chat cu Claude, GPT-4, Gemini, Llama, DeepSeek și 30+ modele, direct din browser — unele fără cont, unele cu cheie API gratuită.",
   "egress": [
     {
@@ -124,8 +124,8 @@
     "ai-liber.pollauto",
     "ai-liber.sbw"
   ],
-  "sizeBytes": 1755010,
-  "sha256": "18c47e0e97468c47e3ac7292d5f62b50c74b04c3e0f561f392815ae652b918a9",
+  "sizeBytes": 1755689,
+  "sha256": "a5600081b64c81621993dbf33f10e00b4606aef80b519697def66e3cc9342807",
   "csp": {
     "present": true,
     "directives": {

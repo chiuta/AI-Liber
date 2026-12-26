@@ -1,7 +1,7 @@
 /* fff-pwa v1 · generat de fff-kit/pwa/pwa.mjs · fără cereri externe, fără importScripts */
 'use strict';
-var SLUG = "ai-liber", VERSION = "2.4.6";
-var PREFIX = 'fff-' + SLUG + '-', CACHE = PREFIX + VERSION + '.u1';   // versiunea nu conține '-', deci sufixul de după ultimul '-' e versiunea
+var SLUG = "ai-liber", VERSION = "2.5.0";
+var PREFIX = 'fff-' + SLUG + '-', CACHE = PREFIX + VERSION + '.ud98661c5';   // versiunea nu conține '-', deci sufixul de după ultimul '-' e versiunea
 var SHELL = ['./manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
   /* biblioteci vendorizate sub 1,5 MB (offline după prima vizită); WebLLM (5,8 MB) intră în cache la prima folosire */
   './vendor/pdfjs/pdf.min.js',
