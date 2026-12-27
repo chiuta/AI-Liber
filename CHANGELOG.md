@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## 2.5.2 — 2026-12-27
+
+- «Șterge datele aplicației» golește acum și istoricul (instantaneele locale): la ștergerea cu reîncărcare, datele șterse rămâneau în „mașina timpului” (fff-kit 1.8.4). Dacă ai șters datele înainte de această versiune, apasă butonul încă o dată.
+
 ## 2.5.1 — 2026-12-26
 
 - Nucleul AI comun (fff-ai) este acum scris direct în ES2017 și înlocuiește varianta coborâtă automat care era în pagină. Răspunsul curge la fel, bucată cu bucată, iar anularea și erorile se tratează identic.
